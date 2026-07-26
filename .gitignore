@@ -1,0 +1,9 @@
+# Build outputs (attach the exe to a GitHub Release instead of committing it)
+*.exe
+*.pdb
+*.old
+
+# Editor/IDE
+.vs/
+*.user
+*.suo
